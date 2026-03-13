@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspScool", "AspScool.csproj", "{C1AF0AD6-0AA7-4EE5-A30C-E1E333105388}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1AF0AD6-0AA7-4EE5-A30C-E1E333105388}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1AF0AD6-0AA7-4EE5-A30C-E1E333105388}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1AF0AD6-0AA7-4EE5-A30C-E1E333105388}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1AF0AD6-0AA7-4EE5-A30C-E1E333105388}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9AE56EAB-A607-4C1A-9426-A5EF1BE3D776}
+	EndGlobalSection
+EndGlobal
