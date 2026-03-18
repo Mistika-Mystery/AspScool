@@ -1,21 +1,30 @@
 using System.Diagnostics;
+using AspScool.Data;
 using AspScool.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace AspScool.Controllers
 {
     public class HomeController : Controller
     {
+        private readonly ApplicationDbContext _context;
         private readonly ILogger<HomeController> _logger;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(ApplicationDbContext context, ILogger<HomeController> logger)
         {
+            _context = context;
             _logger = logger;
         }
 
-        public IActionResult Index()
+        public async Task<IActionResult> Index()
         {
-            return View();
+            var model = new HomeIndexViewModel
+            {
+                UserCount = await _context.Users.CountAsync()
+            };
+
+            return View(model);
         }
 
         public IActionResult Privacy()

@@ -1,8 +1,15 @@
-﻿@{
+﻿@model AspScool.Models.HomeIndexViewModel
+
+@{
     ViewData["Title"] = "Home Page";
 }
 
 <div class="text-center">
     <h1 class="display-4">Welcome</h1>
     <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+
+    <div class="mt-4">
+        <p class="fs-4 mb-1">Users registered in the system</p>
+        <div class="display-5 fw-semibold">@Model.UserCount</div>
+    </div>
 </div>
